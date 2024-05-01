@@ -39,6 +39,19 @@ h6 {
   max-width: fit-content;
 }
 
+.icon-sts {
+  min-width: 1.5em !important;
+  max-width: 1.5em !important;
+  height: 1.5em !important;
+  background-size: contain;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+.pineCone {
+  background-image: url("../src/assets/icons/pinecone.png");
+}
+
 @media (max-width: 750px) {
   body {
     font-size: 0.8em;
@@ -51,7 +64,7 @@ h6 {
   }
 }
 
-@media  (max-width: 450px) {
+@media (max-width: 450px) {
 
   body {
     font-size: 0.55em;
